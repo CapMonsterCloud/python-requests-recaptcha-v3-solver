@@ -1,6 +1,9 @@
 # reCAPTCHA v3 Solver for Python (requests) with CapMonster Cloud
 
-A minimal **Python reCAPTCHA v3 solver**: it finds the sitekey and `action` on the page and gets a high-score v3 token from the official CapMonster Cloud Python SDK. No browser is required. Use it for forms and APIs you own or are allowed to automate that check reCAPTCHA v3 scores.
+[![tests](https://github.com/CapMonsterCloud/python-requests-recaptcha-v3-solver/actions/workflows/test.yml/badge.svg)](https://github.com/CapMonsterCloud/python-requests-recaptcha-v3-solver/actions/workflows/test.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
+A minimal **Python reCAPTCHA v3 solver**: it finds the sitekey and `action` on the page and gets a high-score v3 token from the official [CapMonster Cloud](https://capmonster.cloud/en/recaptcha-v3/?utm_source=github&utm_medium=repo-example&utm_campaign=python-requests-recaptcha-v3&utm_content=intro) Python SDK. No browser is required. Use it for forms and APIs you own or are allowed to automate that check reCAPTCHA v3 scores.
 
 ## What this example does
 
@@ -14,13 +17,13 @@ By default it runs on the public demo page `lessons.zennolab.com`.
 ## Requirements
 
 - Python 3.9+
-- A CapMonster Cloud API key
+- A CapMonster Cloud API key (see [Get an API key](#get-an-api-key))
 
 ## Quick start
 
 ```bash
-git clone https://github.com/CapMonsterCloud/python-requests-recaptcha-v3-capmonster.git
-cd python-requests-recaptcha-v3-capmonster
+git clone https://github.com/CapMonsterCloud/python-requests-recaptcha-v3-solver.git
+cd python-requests-recaptcha-v3-solver
 pip install -r requirements.txt
 
 export CAPMONSTER_API_KEY=your_key        # Windows: set CAPMONSTER_API_KEY=your_key
@@ -52,6 +55,10 @@ pytest -q
 | Low score reported by the site | Increase `--min-score`, keep the same User-Agent and cookies when submitting. |
 | `[ERROR_ZERO_BALANCE]` / `[ERROR_KEY_DOES_NOT_EXIST]` | Top up the balance or check the API key. |
 
+## Get an API key
+
+This example needs a CapMonster Cloud account and API key. Register and get the key on the [reCAPTCHA v3 solver page](https://capmonster.cloud/en/recaptcha-v3/?utm_source=github&utm_medium=repo-example&utm_campaign=python-requests-recaptcha-v3&utm_content=cta). There you will also find pricing and the API description.
+
 ## Responsible use
 
 Use this code only with websites you own or are explicitly permitted to automate. Follow their terms of service and applicable laws, and keep your API key secret.
@@ -59,4 +66,4 @@ Use this code only with websites you own or are explicitly permitted to automate
 ## Links
 
 - Python SDK: [CapMonster Cloud Python SDK](https://github.com/CapMonsterCloud/capmonster-python-captcha-solver)
-- reCAPTCHA v3 solving with CapMonster Cloud: [capmonster.cloud/en/recaptcha-v3](https://capmonster.cloud/en/recaptcha-v3/?utm_source=github&utm_medium=repo-example&utm_campaign=python-requests-recaptcha-v3)
+- reCAPTCHA v3 solving with CapMonster Cloud: [capmonster.cloud/en/recaptcha-v3](https://capmonster.cloud/en/recaptcha-v3/?utm_source=github&utm_medium=repo-example&utm_campaign=python-requests-recaptcha-v3&utm_content=links)
