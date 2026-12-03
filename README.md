@@ -47,6 +47,12 @@ pytest -q
 - **Score is a request, not a guarantee.** `minScore` (0.1-0.9, clamped by `clamp_score()`) asks for a token with at least that score. Match the threshold the target site enforces (Google's default is 0.5); very high values such as 0.9 increase the number of failed attempts.
 - **Enterprise switch.** If the page loads `enterprise.js` or calls `grecaptcha.enterprise`, the request is sent with `isEnterprise=True`.
 
+## reCAPTCHA v3 token basics
+
+- The token is sent to the site's backend (usually in a `g-recaptcha-response` field or an API header); there is no widget to fill.
+- A v3 token is single-use and lives about 2 minutes. Request a new token for every submission and send it right away.
+- The `action` and the page URL must match what the site expects, otherwise the backend rejects the token even if the score is high.
+
 ## Common errors
 
 | Symptom | Cause and fix |
